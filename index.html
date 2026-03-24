@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>PlaceBridge</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/js/java.js">
+</head>
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+  <h2>PlaceBridge</h2>
+  <button onclick="showDashboard()">Dashboard</button>
+</div>
+
+<!-- Hero Section -->
+<div class="hero">
+  <h1>PlaceBridge turns placement chaos into <span>clear outcomes</span></h1>
+  <p>Check eligibility, apply, and track placements easily</p>
+</div>
+
+<!-- Features -->
+<div class="features">
+
+  <div class="card">
+    <h3>Eligibility Checker</h3>
+    <p>Check CGPA, skills & backlog</p>
+  </div>
+
+  <div class="card">
+    <h3>Job Matching</h3>
+    <p>Find best-fit companies</p>
+  </div>
+
+  <div class="card">
+    <h3>Real-Time Alerts</h3>
+    <p>Stay updated with drives</p>
+  </div>
+
+</div>
+
+<!-- Dashboard -->
+<div id="dashboard" class="dashboard">
+
+  <h2>Check Eligibility</h2>
+
+  <input type="number" id="cgpa" placeholder="Enter CGPA">
+  <input type="number" id="backlog" placeholder="Backlogs">
+
+  <button onclick="checkEligibility()">Check</button>
+
+  <h3 id="result"></h3>
+
+  <!-- Company Cards -->
+  <div class="companies" id="companies"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
